@@ -1,0 +1,48 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/OS Files
+*.log
+.DS_Store
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+output.json
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+*.keystore
+keystore/
+keystore.properties
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof
+
+# Project generated / large intermediate data
+.kotlin/
+.codely-cli/
+tools/mapgen/data/
+tools/mapgen/out/
+tools/mapgen/__pycache__/
+tools/submission/__pycache__/
+
+# Large submission binaries (distributed separately, not stored in git)
+submit/video/
+submit/apk/
